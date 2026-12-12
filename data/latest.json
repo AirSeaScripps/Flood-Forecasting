@@ -1,0 +1,1158 @@
+{
+ "schema": "trim_storm.web/1",
+ "title": "California Coastal Compound Flood Forecast (experimental)",
+ "description": "",
+ "buttons": [
+  {
+   "label": "Newport",
+   "site": "NEWPORT"
+  },
+  {
+   "label": "Santa Cruz",
+   "site": "SANTA_CRUZ"
+  },
+  {
+   "label": "Mission Beach",
+   "site": "MISSION_BEACH"
+  },
+  {
+   "label": "Imperial Beach",
+   "site": null
+  },
+  {
+   "label": "Pismo Beach",
+   "site": null
+  },
+  {
+   "label": "Long Beach",
+   "site": null
+  },
+  {
+   "label": "San Clemente",
+   "site": null
+  },
+  {
+   "label": "Crystal Cove",
+   "site": null
+  },
+  {
+   "label": "Doheny State Beach",
+   "site": null
+  },
+  {
+   "label": "Half Moon Bay",
+   "site": null
+  }
+ ],
+ "disclaimer": "Experimental research forecast, updated automatically and not reviewed before posting. For official watches and warnings see the National Weather Service.",
+ "data_sources": [
+  "Terrain model: State of California / Scripps Institution of Oceanography repeat coastal lidar survey. Contact Luc Lenain (llenain@ucsd.edu) or Adam Young (adyoung@ucsd.edu)",
+  "Waves: [CDIP MOP](https://cdip.ucsd.edu/MOP_v1.1/)",
+  "Tides: [NOAA CO-OPS](https://tidesandcurrents.noaa.gov/)",
+  "Rainfall: [NOAA National Blend of Models](https://vlab.noaa.gov/web/mdl/nbm)"
+ ],
+ "generated_utc": "2026-12-12T13:28Z",
+ "days": 14,
+ "stale_hours": 36,
+ "risk_labels": [
+  "No flooding predicted",
+  "Minor flooding possible",
+  "Minor flooding likely",
+  "Moderate flooding possible",
+  "Moderate flooding likely"
+ ],
+ "trim_storm_version": "0.2.0",
+ "sites": [
+  {
+   "site": "MISSION_BEACH",
+   "label": "Mission Beach",
+   "title": "Mission Beach: Compound Flooding Forecast",
+   "detail": "data/sites/MISSION_BEACH.json",
+   "local_tz": "America/Los_Angeles",
+   "run_id": "20261212T13Z",
+   "hazard_term": "seawall overtopping",
+   "forecast_days": 6.0,
+   "drains": {
+    "n_inlets": 66,
+    "max_pct_closed": 47.0,
+    "time_max_utc": "2026-12-12T17:00Z",
+    "backflow_inlets": [
+     "IN19107",
+     "IN10442",
+     "IN10441",
+     "IN10267",
+     "IN10265",
+     "IN10266",
+     "IN10086",
+     "IN22385",
+     "IN22384",
+     "IN09818",
+     "IN09807",
+     "IN09813",
+     "IN09782",
+     "IN09776",
+     "IN09590",
+     "IN09588",
+     "IN09587",
+     "IN09505",
+     "IN09443",
+     "IN33352",
+     "IN35370",
+     "IN34942",
+     "IN08716",
+     "IN08696"
+    ],
+    "backflow_windows": [
+     {
+      "start_utc": "2026-12-12T15:00Z",
+      "end_utc": "2026-12-12T21:00Z",
+      "max_inlets": 24
+     },
+     {
+      "start_utc": "2026-12-13T15:00Z",
+      "end_utc": "2026-12-13T21:00Z",
+      "max_inlets": 18
+     },
+     {
+      "start_utc": "2026-12-14T17:00Z",
+      "end_utc": "2026-12-14T21:00Z",
+      "max_inlets": 13
+     },
+     {
+      "start_utc": "2026-12-15T10:00Z",
+      "end_utc": "2026-12-15T10:00Z",
+      "max_inlets": 1
+     },
+     {
+      "start_utc": "2026-12-15T18:00Z",
+      "end_utc": "2026-12-15T22:00Z",
+      "max_inlets": 6
+     },
+     {
+      "start_utc": "2026-12-16T10:00Z",
+      "end_utc": "2026-12-16T12:00Z",
+      "max_inlets": 5
+     },
+     {
+      "start_utc": "2026-12-16T21:00Z",
+      "end_utc": "2026-12-16T21:00Z",
+      "max_inlets": 1
+     },
+     {
+      "start_utc": "2026-12-17T10:00Z",
+      "end_utc": "2026-12-17T13:00Z",
+      "max_inlets": 8
+     },
+     {
+      "start_utc": "2026-12-18T10:00Z",
+      "end_utc": "2026-12-18T13:00Z",
+      "max_inlets": 17
+     }
+    ],
+    "hazards": {
+     "backflow": {
+      "max_risk_level": 4,
+      "time_max_utc": "2026-12-12T15:00Z",
+      "P_minor_max": 1.0,
+      "P_moderate_max": 1.0,
+      "spells": [
+       {
+        "start_utc": "2026-12-12T14:00Z",
+        "end_utc": "2026-12-12T21:00Z",
+        "start_local": "2026-12-12 06:00",
+        "end_local": "2026-12-12 13:00",
+        "max_risk_level": 4,
+        "time_max_utc": "2026-12-12T15:00Z",
+        "P_minor_max": 1.0,
+        "P_moderate_max": 1.0,
+        "median_h": 8.0
+       },
+       {
+        "start_utc": "2026-12-13T15:00Z",
+        "end_utc": "2026-12-13T21:00Z",
+        "start_local": "2026-12-13 07:00",
+        "end_local": "2026-12-13 13:00",
+        "max_risk_level": 4,
+        "time_max_utc": "2026-12-13T16:00Z",
+        "P_minor_max": 1.0,
+        "P_moderate_max": 0.96,
+        "median_h": 7.0
+       },
+       {
+        "start_utc": "2026-12-14T16:00Z",
+        "end_utc": "2026-12-14T21:00Z",
+        "start_local": "2026-12-14 08:00",
+        "end_local": "2026-12-14 13:00",
+        "max_risk_level": 3,
+        "time_max_utc": "2026-12-14T16:00Z",
+        "P_minor_max": 1.0,
+        "P_moderate_max": 0.447,
+        "median_h": 6.0
+       },
+       {
+        "start_utc": "2026-12-15T09:00Z",
+        "end_utc": "2026-12-15T11:00Z",
+        "start_local": "2026-12-15 01:00",
+        "end_local": "2026-12-15 03:00",
+        "max_risk_level": 2,
+        "time_max_utc": "2026-12-15T10:00Z",
+        "P_minor_max": 0.59,
+        "P_moderate_max": 0.016,
+        "median_h": 3.0
+       },
+       {
+        "start_utc": "2026-12-15T17:00Z",
+        "end_utc": "2026-12-15T22:00Z",
+        "start_local": "2026-12-15 09:00",
+        "end_local": "2026-12-15 14:00",
+        "max_risk_level": 3,
+        "time_max_utc": "2026-12-15T17:00Z",
+        "P_minor_max": 0.993,
+        "P_moderate_max": 0.279,
+        "median_h": 6.0
+       },
+       {
+        "start_utc": "2026-12-16T09:00Z",
+        "end_utc": "2026-12-16T13:00Z",
+        "start_local": "2026-12-16 01:00",
+        "end_local": "2026-12-16 05:00",
+        "max_risk_level": 2,
+        "time_max_utc": "2026-12-16T10:00Z",
+        "P_minor_max": 0.948,
+        "P_moderate_max": 0.047,
+        "median_h": 5.0
+       },
+       {
+        "start_utc": "2026-12-16T20:00Z",
+        "end_utc": "2026-12-16T22:00Z",
+        "start_local": "2026-12-16 12:00",
+        "end_local": "2026-12-16 14:00",
+        "max_risk_level": 2,
+        "time_max_utc": "2026-12-16T21:00Z",
+        "P_minor_max": 0.529,
+        "P_moderate_max": 0.004,
+        "median_h": 3.0
+       },
+       {
+        "start_utc": "2026-12-17T09:00Z",
+        "end_utc": "2026-12-17T14:00Z",
+        "start_local": "2026-12-17 01:00",
+        "end_local": "2026-12-17 06:00",
+        "max_risk_level": 3,
+        "time_max_utc": "2026-12-17T09:00Z",
+        "P_minor_max": 0.997,
+        "P_moderate_max": 0.315,
+        "median_h": 6.0
+       },
+       {
+        "start_utc": "2026-12-18T09:00Z",
+        "end_utc": "2026-12-18T13:00Z",
+        "start_local": "2026-12-18 01:00",
+        "end_local": "2026-12-18 05:00",
+        "max_risk_level": 2,
+        "time_max_utc": "2026-12-18T10:00Z",
+        "P_minor_max": 1.0,
+        "P_moderate_max": 0.0,
+        "median_h": 5.0
+       }
+      ],
+      "n_ungated_inlets": 66,
+      "lowest_rim_m": 1.358
+     },
+     "rain": {
+      "max_risk_level": 0,
+      "time_max_utc": null,
+      "P_minor_max": 0.0,
+      "P_moderate_max": 0.0,
+      "spells": []
+     },
+     "settings": {
+      "backflow_moderate_h": 6.0,
+      "rain_closed_minor_mm": 5.0,
+      "rain_closed_moderate_mm": 15.0,
+      "pct_closed": 50.0,
+      "n_draws": 1000,
+      "p_possible": 0.2,
+      "p_likely": 0.5
+     }
+    },
+    "rain": {
+     "source": "NBM",
+     "cycle_utc": "2026-12-12T00:00Z",
+     "total_mm": 36.9,
+     "max_mm_h": 3.12,
+     "time_max_utc": "2026-12-14T18:00Z",
+     "rule": {
+      "compound_mm_h": 2.5,
+      "pct_closed": 50.0,
+      "light_mm_h": 0.1
+     },
+     "closed_windows": [],
+     "compound_windows": [],
+     "upper": {
+      "percentile": 90,
+      "total_mm": 1.0,
+      "max_mm_h": 0.16
+     }
+    }
+   },
+   "creek": null,
+   "data_sources": [
+    "Terrain model: State of California / Scripps Institution of Oceanography repeat coastal lidar survey. Contact Luc Lenain (llenain@ucsd.edu) or Adam Young (adyoung@ucsd.edu)",
+    "Waves: [CDIP MOP](https://cdip.ucsd.edu/MOP_v1.1/)",
+    "Tides: [NOAA CO-OPS](https://tidesandcurrents.noaa.gov/)",
+    "Rainfall: [NOAA National Blend of Models](https://vlab.noaa.gov/web/mdl/nbm)",
+    "Storm drains: [SanGIS](https://www.sangis.org/)"
+   ],
+   "observe": {
+    "url": "https://script.google.com/macros/s/AKfycbwZIpJHeaTz_Z7tnhHbK4YNZYzpFmiYMwJ4QbNZqaJArfSAh4LQR0YZ-e4fiSDlmO0V/exec",
+    "window_h": [
+     0.25,
+     0.5,
+     1.0,
+     3.0
+    ],
+    "transects": {
+     "MISSION_BEACH": [
+      {
+       "name": "Bottom_of_wall",
+       "description": "Waves reach the bottom of the boardwalk seawall"
+      },
+      {
+       "name": "Bottom_of_Tower_17",
+       "description": "Waves reach the bottom of lifeguard tower 17"
+      },
+      {
+       "name": "Overtopping",
+       "description": "Some waves splash over the boardwalk seawall"
+      }
+     ]
+    }
+   },
+   "pluvial": [],
+   "flood_map": null,
+   "issue_utc": "2026-12-12T13:00Z",
+   "path": "forecasts/MISSION_BEACH/20261212T13Z/",
+   "age_hours": 0.5,
+   "stale": false,
+   "transects": [
+    {
+     "transect_id": "MISSION_BEACH",
+     "lat": 32.7772,
+     "lon": -117.2532,
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.242,
+     "time_max_P_minor": "2026-12-18T12:00Z",
+     "max_P_moderate": 0.072,
+     "time_max_P_moderate": "2026-12-18T12:00Z",
+     "P_any_minor": 0.315,
+     "P_any_moderate": 0.101,
+     "max_TWL_p50_m": 2.9042,
+     "threshold_minor_m": 3.55,
+     "threshold_moderate_m": 4.6,
+     "structure_type": "vertical",
+     "max_P_ov_minor": 0.072,
+     "max_P_ov_moderate": 0.025,
+     "runup_calibrated": false,
+     "drain_max_pct_closed": 47.0,
+     "drain_compound_hours": 0.0
+    }
+   ],
+   "figures": [
+    {
+     "file": "coastal_MISSION_BEACH.png",
+     "title": "Coastal forecast, transect MISSION_BEACH"
+    },
+    {
+     "file": "drain_timeline.png",
+     "title": "Storm drains, bay level and rain"
+    },
+    {
+     "file": "diagnostics/overview_MISSION_BEACH.png",
+     "title": "Wave energy and runup on the beach profile, transect MISSION_BEACH"
+    }
+   ],
+   "tables": [
+    {
+     "file": "coastal_summary.csv",
+     "title": "Coastal forecast, transect summary"
+    },
+    {
+     "file": "coastal_timeseries.csv",
+     "title": "Coastal forecast, transect timeseries"
+    },
+    {
+     "file": "drain_timeline.csv",
+     "title": "Storm drains, bay level and rain"
+    },
+    {
+     "file": "rain_timeseries.csv",
+     "title": "rain timeseries"
+    }
+   ],
+   "history": [
+    {
+     "run_id": "20261212T13Z",
+     "issue_utc": "2026-12-12T13:00Z",
+     "path": "forecasts/MISSION_BEACH/20261212T13Z/",
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.242,
+     "max_P_moderate": 0.072
+    },
+    {
+     "run_id": "20261211T13Z",
+     "issue_utc": "2026-12-11T13:00Z",
+     "path": "forecasts/MISSION_BEACH/20261211T13Z/",
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.14,
+     "max_P_moderate": 0.019
+    },
+    {
+     "run_id": "20261210T16Z",
+     "issue_utc": "2026-12-10T16:00Z",
+     "path": "forecasts/MISSION_BEACH/20261210T16Z/",
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.419,
+     "max_P_moderate": 0.104
+    },
+    {
+     "run_id": "20261210T13Z",
+     "issue_utc": "2026-12-10T13:00Z",
+     "path": "forecasts/MISSION_BEACH/20261210T13Z/",
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.386,
+     "max_P_moderate": 0.093
+    },
+    {
+     "run_id": "20261210T00Z",
+     "issue_utc": "2026-12-10T00:00Z",
+     "path": "forecasts/MISSION_BEACH/20261210T00Z/",
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.42,
+     "max_P_moderate": 0.095
+    },
+    {
+     "run_id": "20261209T13Z",
+     "issue_utc": "2026-12-09T13:00Z",
+     "path": "forecasts/MISSION_BEACH/20261209T13Z/",
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.309,
+     "max_P_moderate": 0.112
+    },
+    {
+     "run_id": "20261208T13Z",
+     "issue_utc": "2026-12-08T13:00Z",
+     "path": "forecasts/MISSION_BEACH/20261208T13Z/",
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.288,
+     "max_P_moderate": 0.092
+    },
+    {
+     "run_id": "20261207T13Z",
+     "issue_utc": "2026-12-07T13:00Z",
+     "path": "forecasts/MISSION_BEACH/20261207T13Z/",
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.263,
+     "max_P_moderate": 0.1
+    },
+    {
+     "run_id": "20261206T13Z",
+     "issue_utc": "2026-12-06T13:00Z",
+     "path": "forecasts/MISSION_BEACH/20261206T13Z/",
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.279,
+     "max_P_moderate": 0.098
+    },
+    {
+     "run_id": "20261205T13Z",
+     "issue_utc": "2026-12-05T13:00Z",
+     "path": "forecasts/MISSION_BEACH/20261205T13Z/",
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.379,
+     "max_P_moderate": 0.16
+    },
+    {
+     "run_id": "20261204T13Z",
+     "issue_utc": "2026-12-04T13:00Z",
+     "path": "forecasts/MISSION_BEACH/20261204T13Z/",
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.349,
+     "max_P_moderate": 0.139
+    },
+    {
+     "run_id": "20261203T13Z",
+     "issue_utc": "2026-12-03T13:00Z",
+     "path": "forecasts/MISSION_BEACH/20261203T13Z/",
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.174,
+     "max_P_moderate": 0.051
+    },
+    {
+     "run_id": "20261202T13Z",
+     "issue_utc": "2026-12-02T13:00Z",
+     "path": "forecasts/MISSION_BEACH/20261202T13Z/",
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.105,
+     "max_P_moderate": 0.027
+    },
+    {
+     "run_id": "20261201T23Z",
+     "issue_utc": "2026-12-01T23:00Z",
+     "path": "forecasts/MISSION_BEACH/20261201T23Z/",
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.147,
+     "max_P_moderate": 0.052
+    },
+    {
+     "run_id": "20261201T22Z",
+     "issue_utc": "2026-12-01T22:00Z",
+     "path": "forecasts/MISSION_BEACH/20261201T22Z/",
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.148,
+     "max_P_moderate": 0.052
+    },
+    {
+     "run_id": "20261201T21Z",
+     "issue_utc": "2026-12-01T21:00Z",
+     "path": "forecasts/MISSION_BEACH/20261201T21Z/",
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.157,
+     "max_P_moderate": 0.053
+    }
+   ]
+  },
+  {
+   "site": "NEWPORT",
+   "label": "Newport",
+   "title": "Newport: Compound Flooding Forecast",
+   "detail": "data/sites/NEWPORT.json",
+   "local_tz": "America/Los_Angeles",
+   "run_id": "20261212T13Z",
+   "hazard_term": "berm overtopping",
+   "forecast_days": 6.0,
+   "drains": {
+    "n_inlets": 211,
+    "max_pct_closed": 73.9,
+    "time_max_utc": "2026-12-12T18:00Z",
+    "backflow_inlets": [],
+    "backflow_windows": [],
+    "hazards": {
+     "backflow": {
+      "max_risk_level": 0,
+      "time_max_utc": null,
+      "P_minor_max": 0.124,
+      "P_moderate_max": 0.0,
+      "spells": [],
+      "n_ungated_inlets": 1,
+      "lowest_rim_m": 1.983
+     },
+     "rain": {
+      "max_risk_level": 0,
+      "time_max_utc": null,
+      "P_minor_max": 0.0,
+      "P_moderate_max": 0.0,
+      "spells": []
+     },
+     "settings": {
+      "backflow_moderate_h": 3.0,
+      "rain_closed_minor_mm": 5.0,
+      "rain_closed_moderate_mm": 15.0,
+      "pct_closed": 50.0,
+      "n_draws": 1000,
+      "p_possible": 0.2,
+      "p_likely": 0.5
+     }
+    },
+    "rain": {
+     "source": "NBM",
+     "cycle_utc": "2026-12-12T00:00Z",
+     "total_mm": 26.6,
+     "max_mm_h": 2.45,
+     "time_max_utc": "2026-12-14T18:00Z",
+     "rule": {
+      "compound_mm_h": 2.5,
+      "pct_closed": 50.0,
+      "light_mm_h": 0.1
+     },
+     "closed_windows": [],
+     "compound_windows": [],
+     "upper": {
+      "percentile": 90,
+      "total_mm": 0.0,
+      "max_mm_h": 0.0
+     }
+    }
+   },
+   "creek": null,
+   "data_sources": [
+    "Terrain model: State of California / Scripps Institution of Oceanography repeat coastal lidar survey. Contact Luc Lenain (llenain@ucsd.edu) or Adam Young (adyoung@ucsd.edu)",
+    "Waves: [CDIP MOP](https://cdip.ucsd.edu/MOP_v1.1/)",
+    "Tides: [NOAA CO-OPS](https://tidesandcurrents.noaa.gov/)",
+    "Rainfall: [NOAA National Blend of Models](https://vlab.noaa.gov/web/mdl/nbm)"
+   ],
+   "observe": {
+    "url": "https://script.google.com/macros/s/AKfycbwZIpJHeaTz_Z7tnhHbK4YNZYzpFmiYMwJ4QbNZqaJArfSAh4LQR0YZ-e4fiSDlmO0V/exec",
+    "window_h": [
+     0.25,
+     0.5,
+     1.0,
+     3.0
+    ],
+    "transects": {
+     "NEWPORT": [
+      {
+       "name": "top_of_berm",
+       "description": "Crest of the sand berm in front of 8th Street"
+      },
+      {
+       "name": "street_flooding",
+       "description": "Water reaches the lamppost at the end of 8th Street."
+      }
+     ]
+    }
+   },
+   "pluvial": [
+    {
+     "scenario": "storm_wettest6h",
+     "png": "pluvial/map_storm_wettest6h.png",
+     "title": "Rain ponding, wettest 6 h of the forecast",
+     "kind": "from_rain",
+     "bounds_latlon": [
+      [
+       33.598165,
+       -117.934204
+      ],
+      [
+       33.619693,
+       -117.90151
+      ]
+     ],
+     "classes": [
+      {
+       "min_m": 0.05,
+       "max_m": 0.1,
+       "color": "#c6dbef"
+      },
+      {
+       "min_m": 0.1,
+       "max_m": 0.2,
+       "color": "#6baed6"
+      },
+      {
+       "min_m": 0.2,
+       "max_m": 0.3,
+       "color": "#2171b5"
+      },
+      {
+       "min_m": 0.3,
+       "max_m": 0.5,
+       "color": "#08519c"
+      },
+      {
+       "min_m": 0.5,
+       "max_m": null,
+       "color": "#08306b"
+      }
+     ],
+     "rain_window_utc": [
+      "2026-12-14T12:00Z",
+      "2026-12-14T18:00Z"
+     ],
+     "rain_total_mm": 12.85,
+     "rain_excess_mm_hr": 1.927,
+     "duration_min": 360,
+     "bay_level_m": 1.638,
+     "drains_open": 209,
+     "drains_closed": 40,
+     "area_ha_over_10cm": 6.09,
+     "area_ha_over_30cm": 0.91,
+     "max_depth_m": 0.642
+    }
+   ],
+   "flood_map": null,
+   "issue_utc": "2026-12-12T13:00Z",
+   "path": "forecasts/NEWPORT/20261212T13Z/",
+   "age_hours": 0.5,
+   "stale": false,
+   "transects": [
+    {
+     "transect_id": "NEWPORT",
+     "lat": 33.6027,
+     "lon": -117.9111,
+     "max_risk_level": 1.0,
+     "max_P_minor": 0.213,
+     "time_max_P_minor": "2026-12-17T12:00Z",
+     "max_P_moderate": 0.098,
+     "time_max_P_moderate": "2026-12-17T12:00Z",
+     "P_any_minor": 0.381,
+     "P_any_moderate": 0.2,
+     "max_TWL_p50_m": 3.8016,
+     "threshold_minor_m": 5.1,
+     "threshold_moderate_m": 6.1,
+     "structure_type": null,
+     "max_P_ov_minor": null,
+     "max_P_ov_moderate": null,
+     "runup_calibrated": true,
+     "drain_max_pct_closed": 73.9,
+     "drain_compound_hours": 0.0
+    }
+   ],
+   "figures": [
+    {
+     "file": "coastal_NEWPORT.png",
+     "title": "Coastal forecast, transect NEWPORT"
+    },
+    {
+     "file": "drain_timeline.png",
+     "title": "Storm drains, bay level and rain"
+    },
+    {
+     "file": "diagnostics/overview_NEWPORT.png",
+     "title": "Wave energy and runup on the beach profile, transect NEWPORT"
+    }
+   ],
+   "tables": [
+    {
+     "file": "coastal_summary.csv",
+     "title": "Coastal forecast, transect summary"
+    },
+    {
+     "file": "coastal_timeseries.csv",
+     "title": "Coastal forecast, transect timeseries"
+    },
+    {
+     "file": "drain_timeline.csv",
+     "title": "Storm drains, bay level and rain"
+    },
+    {
+     "file": "rain_timeseries.csv",
+     "title": "rain timeseries"
+    }
+   ],
+   "history": [
+    {
+     "run_id": "20261212T13Z",
+     "issue_utc": "2026-12-12T13:00Z",
+     "path": "forecasts/NEWPORT/20261212T13Z/",
+     "max_risk_level": 1.0,
+     "max_P_minor": 0.213,
+     "max_P_moderate": 0.098
+    },
+    {
+     "run_id": "20261211T13Z",
+     "issue_utc": "2026-12-11T13:00Z",
+     "path": "forecasts/NEWPORT/20261211T13Z/",
+     "max_risk_level": 1.0,
+     "max_P_minor": 0.257,
+     "max_P_moderate": 0.128
+    },
+    {
+     "run_id": "20261210T13Z",
+     "issue_utc": "2026-12-10T13:00Z",
+     "path": "forecasts/NEWPORT/20261210T13Z/",
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.161,
+     "max_P_moderate": 0.06
+    },
+    {
+     "run_id": "20261209T13Z",
+     "issue_utc": "2026-12-09T13:00Z",
+     "path": "forecasts/NEWPORT/20261209T13Z/",
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.183,
+     "max_P_moderate": 0.066
+    },
+    {
+     "run_id": "20261208T13Z",
+     "issue_utc": "2026-12-08T13:00Z",
+     "path": "forecasts/NEWPORT/20261208T13Z/",
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.15,
+     "max_P_moderate": 0.053
+    },
+    {
+     "run_id": "20261207T13Z",
+     "issue_utc": "2026-12-07T13:00Z",
+     "path": "forecasts/NEWPORT/20261207T13Z/",
+     "max_risk_level": 1.0,
+     "max_P_minor": 0.212,
+     "max_P_moderate": 0.083
+    },
+    {
+     "run_id": "20261206T13Z",
+     "issue_utc": "2026-12-06T13:00Z",
+     "path": "forecasts/NEWPORT/20261206T13Z/",
+     "max_risk_level": 1.0,
+     "max_P_minor": 0.322,
+     "max_P_moderate": 0.143
+    },
+    {
+     "run_id": "20261205T13Z",
+     "issue_utc": "2026-12-05T13:00Z",
+     "path": "forecasts/NEWPORT/20261205T13Z/",
+     "max_risk_level": 1.0,
+     "max_P_minor": 0.357,
+     "max_P_moderate": 0.166
+    },
+    {
+     "run_id": "20261204T13Z",
+     "issue_utc": "2026-12-04T13:00Z",
+     "path": "forecasts/NEWPORT/20261204T13Z/",
+     "max_risk_level": 1.0,
+     "max_P_minor": 0.316,
+     "max_P_moderate": 0.135
+    },
+    {
+     "run_id": "20261203T13Z",
+     "issue_utc": "2026-12-03T13:00Z",
+     "path": "forecasts/NEWPORT/20261203T13Z/",
+     "max_risk_level": 1.0,
+     "max_P_minor": 0.291,
+     "max_P_moderate": 0.138
+    },
+    {
+     "run_id": "20261202T13Z",
+     "issue_utc": "2026-12-02T13:00Z",
+     "path": "forecasts/NEWPORT/20261202T13Z/",
+     "max_risk_level": 1.0,
+     "max_P_minor": 0.262,
+     "max_P_moderate": 0.116
+    },
+    {
+     "run_id": "20261201T13Z",
+     "issue_utc": "2026-12-01T13:00Z",
+     "path": "forecasts/NEWPORT/20261201T13Z/",
+     "max_risk_level": 1.0,
+     "max_P_minor": 0.273,
+     "max_P_moderate": 0.135
+    },
+    {
+     "run_id": "20261130T13Z",
+     "issue_utc": "2026-11-30T13:00Z",
+     "path": "forecasts/NEWPORT/20261130T13Z/",
+     "max_risk_level": 3.0,
+     "max_P_minor": 0.368,
+     "max_P_moderate": 0.207
+    },
+    {
+     "run_id": "20261129T13Z",
+     "issue_utc": "2026-11-29T13:00Z",
+     "path": "forecasts/NEWPORT/20261129T13Z/",
+     "max_risk_level": 1.0,
+     "max_P_minor": 0.335,
+     "max_P_moderate": 0.182
+    }
+   ]
+  },
+  {
+   "site": "SANTA_CRUZ",
+   "label": "Santa Cruz",
+   "title": "Santa Cruz: Compound Flooding Forecast",
+   "detail": "data/sites/SANTA_CRUZ.json",
+   "local_tz": "America/Los_Angeles",
+   "run_id": "20261212T13Z",
+   "hazard_term": "beach overtopping",
+   "forecast_days": 6.0,
+   "drains": {
+    "n_inlets": 60,
+    "max_pct_closed": 0.0,
+    "time_max_utc": "2026-12-12T13:00Z",
+    "backflow_inlets": [],
+    "backflow_windows": [],
+    "hazards": {
+     "backflow": {
+      "max_risk_level": 0,
+      "time_max_utc": null,
+      "P_minor_max": 0.0,
+      "P_moderate_max": 0.0,
+      "spells": [],
+      "n_ungated_inlets": 60,
+      "lowest_rim_m": 3.085
+     },
+     "rain": {
+      "max_risk_level": 0,
+      "time_max_utc": null,
+      "P_minor_max": 0.0,
+      "P_moderate_max": 0.0,
+      "spells": []
+     },
+     "settings": {
+      "backflow_moderate_h": 3.0,
+      "rain_closed_minor_mm": 5.0,
+      "rain_closed_moderate_mm": 15.0,
+      "pct_closed": 50.0,
+      "n_draws": 1000,
+      "p_possible": 0.2,
+      "p_likely": 0.5
+     }
+    },
+    "rain": {
+     "source": "NBM",
+     "cycle_utc": "2026-12-12T00:00Z",
+     "total_mm": 18.2,
+     "max_mm_h": 1.68,
+     "time_max_utc": "2026-12-15T00:00Z",
+     "rule": {
+      "compound_mm_h": 2.5,
+      "pct_closed": 50.0,
+      "light_mm_h": 0.1
+     },
+     "closed_windows": [],
+     "compound_windows": [],
+     "upper": {
+      "percentile": 90,
+      "total_mm": 8.9,
+      "max_mm_h": 0.97
+     }
+    }
+   },
+   "creek": {
+    "name": "Soquel Creek",
+    "elevated_cfs": 300.0,
+    "moderate_cfs": null,
+    "high_swl_m": 1.669,
+    "in_headline": true,
+    "hazard": {
+     "max_risk_level": 0,
+     "time_max_utc": null,
+     "P_minor_max": 0.0,
+     "P_moderate_max": 0.0,
+     "spells": []
+    },
+    "obs_last": {
+     "time_utc": "2026-12-12T13:00Z",
+     "flow_cfs": 8.8
+    },
+    "nwm": {
+     "short_range": {
+      "cycle_utc": "2026-12-12T11:00Z",
+      "seconds": 24.2,
+      "MB": 246.2
+     },
+     "medium_range": {
+      "cycle_utc": "2026-12-12T06:00Z",
+      "members": 6,
+      "seconds": 56.2,
+      "MB": 253.9,
+      "workers": 6
+     }
+    }
+   },
+   "data_sources": [
+    "Terrain model: State of California / Scripps Institution of Oceanography repeat coastal lidar survey. Contact Luc Lenain (llenain@ucsd.edu) or Adam Young (adyoung@ucsd.edu)",
+    "Waves: [CDIP MOP](https://cdip.ucsd.edu/MOP_v1.1/)",
+    "Tides: [NOAA CO-OPS](https://tidesandcurrents.noaa.gov/)",
+    "Rainfall: [NOAA National Blend of Models](https://vlab.noaa.gov/web/mdl/nbm)",
+    "Stream flow: [USGS (Soquel Creek at Soquel)](https://waterdata.usgs.gov/monitoring-location/USGS-11160000); [NOAA National Water Model](https://water.noaa.gov/about/nwm)"
+   ],
+   "observe": {
+    "url": "https://script.google.com/macros/s/AKfycbwZIpJHeaTz_Z7tnhHbK4YNZYzpFmiYMwJ4QbNZqaJArfSAh4LQR0YZ-e4fiSDlmO0V/exec",
+    "window_h": [
+     0.25,
+     0.5,
+     1.0,
+     3.0
+    ],
+    "transects": {
+     "Capitola": [
+      {
+       "name": "top_of_berm",
+       "description": "Water reaches the crest of the Capitola Beach sand berm in front of Zelda's"
+      },
+      {
+       "name": "back_of_berm",
+       "description": "Water reaches the seawall of Zelda's patio."
+      },
+      {
+       "name": "street_level",
+       "description": "Water floods the Capitola Beach parking lot."
+      }
+     ]
+    }
+   },
+   "pluvial": [],
+   "flood_map": null,
+   "issue_utc": "2026-12-12T13:00Z",
+   "path": "forecasts/SANTA_CRUZ/20261212T13Z/",
+   "age_hours": 0.5,
+   "stale": false,
+   "transects": [
+    {
+     "transect_id": "Capitola",
+     "lat": 36.9718,
+     "lon": -121.9507,
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.191,
+     "time_max_P_minor": "2026-12-18T12:00Z",
+     "max_P_moderate": 0.118,
+     "time_max_P_moderate": "2026-12-18T12:00Z",
+     "P_any_minor": 0.27,
+     "P_any_moderate": 0.175,
+     "max_TWL_p50_m": 3.1101,
+     "threshold_minor_m": 3.9,
+     "threshold_moderate_m": 4.3,
+     "structure_type": null,
+     "max_P_ov_minor": null,
+     "max_P_ov_moderate": null,
+     "runup_calibrated": true,
+     "drain_max_pct_closed": 0.0,
+     "drain_compound_hours": 0.0
+    }
+   ],
+   "figures": [
+    {
+     "file": "coastal_Capitola.png",
+     "title": "Coastal forecast, transect Capitola"
+    },
+    {
+     "file": "drain_timeline.png",
+     "title": "Storm drains, bay level and rain"
+    },
+    {
+     "file": "diagnostics/overview_Capitola.png",
+     "title": "Wave energy and runup on the beach profile, transect Capitola"
+    }
+   ],
+   "tables": [
+    {
+     "file": "coastal_summary.csv",
+     "title": "Coastal forecast, transect summary"
+    },
+    {
+     "file": "coastal_timeseries.csv",
+     "title": "Coastal forecast, transect timeseries"
+    },
+    {
+     "file": "drain_timeline.csv",
+     "title": "Storm drains, bay level and rain"
+    },
+    {
+     "file": "rain_timeseries.csv",
+     "title": "rain timeseries"
+    }
+   ],
+   "history": [
+    {
+     "run_id": "20261212T13Z",
+     "issue_utc": "2026-12-12T13:00Z",
+     "path": "forecasts/SANTA_CRUZ/20261212T13Z/",
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.191,
+     "max_P_moderate": 0.118
+    },
+    {
+     "run_id": "20261211T13Z",
+     "issue_utc": "2026-12-11T13:00Z",
+     "path": "forecasts/SANTA_CRUZ/20261211T13Z/",
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.028,
+     "max_P_moderate": 0.013
+    },
+    {
+     "run_id": "20261210T13Z",
+     "issue_utc": "2026-12-10T13:00Z",
+     "path": "forecasts/SANTA_CRUZ/20261210T13Z/",
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.074,
+     "max_P_moderate": 0.038
+    },
+    {
+     "run_id": "20261209T13Z",
+     "issue_utc": "2026-12-09T13:00Z",
+     "path": "forecasts/SANTA_CRUZ/20261209T13Z/",
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.16,
+     "max_P_moderate": 0.084
+    },
+    {
+     "run_id": "20261208T13Z",
+     "issue_utc": "2026-12-08T13:00Z",
+     "path": "forecasts/SANTA_CRUZ/20261208T13Z/",
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.195,
+     "max_P_moderate": 0.094
+    },
+    {
+     "run_id": "20261207T13Z",
+     "issue_utc": "2026-12-07T13:00Z",
+     "path": "forecasts/SANTA_CRUZ/20261207T13Z/",
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.139,
+     "max_P_moderate": 0.072
+    },
+    {
+     "run_id": "20261206T13Z",
+     "issue_utc": "2026-12-06T13:00Z",
+     "path": "forecasts/SANTA_CRUZ/20261206T13Z/",
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.18,
+     "max_P_moderate": 0.09
+    },
+    {
+     "run_id": "20261205T13Z",
+     "issue_utc": "2026-12-05T13:00Z",
+     "path": "forecasts/SANTA_CRUZ/20261205T13Z/",
+     "max_risk_level": 1.0,
+     "max_P_minor": 0.21,
+     "max_P_moderate": 0.114
+    },
+    {
+     "run_id": "20261204T13Z",
+     "issue_utc": "2026-12-04T13:00Z",
+     "path": "forecasts/SANTA_CRUZ/20261204T13Z/",
+     "max_risk_level": 1.0,
+     "max_P_minor": 0.215,
+     "max_P_moderate": 0.117
+    },
+    {
+     "run_id": "20261203T13Z",
+     "issue_utc": "2026-12-03T13:00Z",
+     "path": "forecasts/SANTA_CRUZ/20261203T13Z/",
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.129,
+     "max_P_moderate": 0.063
+    },
+    {
+     "run_id": "20261202T13Z",
+     "issue_utc": "2026-12-02T13:00Z",
+     "path": "forecasts/SANTA_CRUZ/20261202T13Z/",
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.134,
+     "max_P_moderate": 0.06
+    },
+    {
+     "run_id": "20261201T13Z",
+     "issue_utc": "2026-12-01T13:00Z",
+     "path": "forecasts/SANTA_CRUZ/20261201T13Z/",
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.055,
+     "max_P_moderate": 0.03
+    },
+    {
+     "run_id": "20261130T23Z",
+     "issue_utc": "2026-11-30T23:00Z",
+     "path": "forecasts/SANTA_CRUZ/20261130T23Z/",
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.054,
+     "max_P_moderate": 0.024
+    },
+    {
+     "run_id": "20261130T13Z",
+     "issue_utc": "2026-11-30T13:00Z",
+     "path": "forecasts/SANTA_CRUZ/20261130T13Z/",
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.125,
+     "max_P_moderate": 0.062
+    },
+    {
+     "run_id": "20261129T13Z",
+     "issue_utc": "2026-11-29T13:00Z",
+     "path": "forecasts/SANTA_CRUZ/20261129T13Z/",
+     "max_risk_level": 0.0,
+     "max_P_minor": 0.117,
+     "max_P_moderate": 0.053
+    }
+   ]
+  }
+ ]
+}
